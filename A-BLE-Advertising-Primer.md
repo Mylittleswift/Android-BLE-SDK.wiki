@@ -1,3 +1,5 @@
+http://www.argenox.com/a-ble-advertising-primer/
+
 BLE Advertising is one of the most important aspects of Bluetooth Low Energy. Understanding how to properly use advertisements can help you lower your power consumption, speed up your connections, and improve reliability. We’re going to go over how they work and how to use them.
 
 
@@ -176,7 +178,7 @@ Conclusion
 We’ve covered some of the most popular BLE and Bluetooth devices, their specifications and some of the key aspects to keep in mind when making a decision.
 
 As always, there are many details and concerns that come into play when creating a BLE product. We’re committed to help you get it done right, so feel free to get in touch with us to discuss.
+
 References
 [1] Bluetooth Special Interest Group. Bluetooth v4.2 Specification
-
 [2] Apple Inc. iBeacon for Developers.
